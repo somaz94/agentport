@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.3.0](https://github.com/somaz94/agentport/compare/v0.2.0...v0.3.0) (2026-12-09)
+
+### Features
+
+- **sync:** add a project scope that syncs a repository's .claude into one target's project directories ([64c177f](https://github.com/somaz94/agentport/commit/64c177f01b163ef05fdb44b1a26578dff99e72f8))
+
+### Documentation
+
+- add a demo GIF of the convert loss report ([e0af2fc](https://github.com/somaz94/agentport/commit/e0af2fcdb6a7d357953b20448bc5a011ee5b3bec))
+
+### Chores
+
+- **deps:** bump go.yaml.in/yaml/v3 (#1) ([#1](https://github.com/somaz94/agentport/pull/1)) ([2dab2f8](https://github.com/somaz94/agentport/commit/2dab2f88b20931470f029a139de30123beb23115))
+
+### Contributors
+
+- somaz
+
+<br/>
+
 ## [v0.2.0](https://github.com/somaz94/agentport/compare/v0.1.1...v0.2.0) (2026-10-15)
 
 ### Features
