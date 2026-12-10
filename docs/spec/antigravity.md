@@ -28,6 +28,8 @@ Where the bundled docs and a probe disagree, the probe wins and the row says so.
 
 Skills, agents, rules and always-on instructions are hot-reloaded; no restart is needed after a write (probe). Workflows are deprecated in favour of skills; the bundled `migrate-workflows` skill moves them (docs).
 
+Workspace skills and agents load only when the folder is a registered Antigravity project; opening a repo alone is not enough. Unregistered, the `/` menu lists global skills only and the hub log repeats an `outside-of-project.json` lookup failure. Register it from the workspace picker (or `agy --new-project`) and open a new conversation. A skill with `disable-model-invocation: true` never appears in the model's list, so judge workspace loading by whether the repo's agents are visible. (Observed 2026-10-27.)
+
 <br/>
 
 ## Skill frontmatter
